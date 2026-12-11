@@ -9,6 +9,10 @@ Main index of everything I'm learning. Each course has its own folder under `cou
 | Course | Status | Started | Progress | Next step |
 |--------|--------|---------|----------|-----------|
 | [AI Integration](courses/ai-integration/) | Active | 2026-12-11 | 2% | Day 1: get an API key, run the first call, do the exercises |
+<<<<<<< Updated upstream
+=======
+| [Project Management](courses/project-management/) | Active | 2026-12-11 | 2% | Day 1: finish exercises, choose practice project and certification |
+>>>>>>> Stashed changes
 
 ## Paused
 

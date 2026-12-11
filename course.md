@@ -2,14 +2,13 @@
 
 Main index of everything I'm learning. Each course has its own folder under `courses/`, with its plan, current state, notes, resources and a progress log.
 
-**Current focus:** [Project Management](courses/project-management/)
+**Current focus:** [AI Integration](courses/ai-integration/)
 
 ## Active
 
 | Course | Status | Started | Progress | Next step |
 |--------|--------|---------|----------|-----------|
 | [AI Integration](courses/ai-integration/) | Active | 2026-12-11 | 2% | Day 1: get an API key, run the first call, do the exercises |
-| [Project Management](courses/project-management/) | Active | 2026-12-11 | 0% | Module 1: Foundations, choose a certification |
 
 ## Paused
 
